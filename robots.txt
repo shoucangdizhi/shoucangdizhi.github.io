@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shoucangdizhi.github.io/sitemap.xml
